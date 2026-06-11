@@ -1,0 +1,130 @@
+{
+  "info": {
+    "_postman_id": "df3e4922-a5dc-4ea1-8ee7-0d7e239862e1",
+    "name": "JIRA API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "3834898"
+  },
+  "item": [
+    {
+      "name": "Create Bug",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "YOUR_ATLASSIAN_API_TOKEN",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "sanjay.srajput83@gmail.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"fields\": {\r\n    \"project\": {\r\n      \"key\": \"KAN\"\r\n    },\r\n    \"summary\": \"Dropdowns are not working\",\r\n    \"description\": {\r\n      \"type\": \"doc\",\r\n      \"version\": 1,\r\n      \"content\": [\r\n        {\r\n          \"type\": \"paragraph\",\r\n          \"content\": [\r\n            {\r\n              \"type\": \"text\",\r\n              \"text\": \"Creating bug using Jira REST API\"\r\n            }\r\n          ]\r\n        }\r\n      ]\r\n    },\r\n    \"issuetype\": {\r\n      \"name\": \"Bug\"\r\n    }\r\n  }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://sanjaysrajput83.atlassian.net/rest/api/3/issue",
+          "protocol": "https",
+          "host": [
+            "sanjaysrajput83",
+            "atlassian",
+            "net"
+          ],
+          "path": [
+            "rest",
+            "api",
+            "3",
+            "issue"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Add Attachment",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "YOUR_ATLASSIAN_API_TOKEN",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "sanjay.srajput83@gmail.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "X-Atlassian-Token",
+            "value": "no-check",
+            "type": "text"
+          },
+          {
+            "key": "",
+            "value": "",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "uuid": "b9bdd84d-00c5-4bfa-a793-419900eb1d15",
+              "src": "/C:/Users/Sanjay-PC/Downloads/Gemini_Generated_Image_tanc2ktanc2ktanc.png"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://sanjaysrajput83.atlassian.net/rest/api/3/issue/10083/attachments",
+          "protocol": "https",
+          "host": [
+            "sanjaysrajput83",
+            "atlassian",
+            "net"
+          ],
+          "path": [
+            "rest",
+            "api",
+            "3",
+            "issue",
+            "10083",
+            "attachments"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

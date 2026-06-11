@@ -1,0 +1,168 @@
+{
+  "info": {
+    "_postman_id": "3224d119-d4fb-419a-9990-d1e0223a2041",
+    "name": "Ecom",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "3834898",
+    "_collection_link": "https://go.postman.co/collection/3834898-3224d119-d4fb-419a-9990-d1e0223a2041?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Ecom",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Create Product",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YTFkMzdiYTE3ZWUzZTc4YmFhZTZlYTEiLCJ1c2VyRW1haWwiOiJzYW5qYXkucWFlbmdpbmVlckBnbWFpbC5jb20iLCJ1c2VyTW9iaWxlIjo4MzE5OTk5OTk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzgwMzE3OTUxLCJleHAiOjE4MTE4NzU1NTF9.5IKGrzlalcHiRi_yLYhTawGJ2mnPhojAsfpfEz0v5To",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "productName",
+              "value": "qwerty",
+              "type": "text",
+              "uuid": "f61d2392-5dbc-43e0-af0f-b62cc303e93c"
+            },
+            {
+              "key": "productAddedBy",
+              "value": "6a1d37ba17ee3e78baae6ea1",
+              "type": "text",
+              "uuid": "eea75ec5-a8f5-464c-9aa2-af3dd224576c"
+            },
+            {
+              "key": "productCategory",
+              "value": "fashion",
+              "type": "text",
+              "uuid": "059ff2ac-b765-4208-819f-d1f18740c726"
+            },
+            {
+              "key": "productSubCategory",
+              "value": "shirts",
+              "type": "text",
+              "uuid": "b9120919-9da5-4143-900a-f4e7d7c9bb62"
+            },
+            {
+              "key": "productPrice",
+              "value": "11500",
+              "type": "text",
+              "uuid": "606d5830-cefe-430b-9680-595262ba11c6"
+            },
+            {
+              "key": "productDescription",
+              "value": "Addias Originals",
+              "type": "text",
+              "uuid": "2b3cff99-03f2-4956-937e-576c27b1e600"
+            },
+            {
+              "key": "productFor",
+              "value": "women",
+              "type": "text",
+              "uuid": "5efc4451-09ec-4777-84cf-2936115e25e4"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://rahulshettyacademy.com/api/ecom/product/add-product",
+          "protocol": "https",
+          "host": [
+            "rahulshettyacademy",
+            "com"
+          ],
+          "path": [
+            "api",
+            "ecom",
+            "product",
+            "add-product"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create Order",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YTFkMzdiYTE3ZWUzZTc4YmFhZTZlYTEiLCJ1c2VyRW1haWwiOiJzYW5qYXkucWFlbmdpbmVlckBnbWFpbC5jb20iLCJ1c2VyTW9iaWxlIjo4MzE5OTk5OTk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzgwMzE3OTUxLCJleHAiOjE4MTE4NzU1NTF9.5IKGrzlalcHiRi_yLYhTawGJ2mnPhojAsfpfEz0v5To",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"orders\": [\r\n        {\r\n            \"country\": \"India\",\r\n            \"productOrderedId\": \"6a1d82ac17ee3e78baaf6124\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://rahulshettyacademy.com/api/ecom/order/create-order",
+          "protocol": "https",
+          "host": [
+            "rahulshettyacademy",
+            "com"
+          ],
+          "path": [
+            "api",
+            "ecom",
+            "order",
+            "create-order"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Product",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YTFkMzdiYTE3ZWUzZTc4YmFhZTZlYTEiLCJ1c2VyRW1haWwiOiJzYW5qYXkucWFlbmdpbmVlckBnbWFpbC5jb20iLCJ1c2VyTW9iaWxlIjo4MzE5OTk5OTk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzgwMzE3OTUxLCJleHAiOjE4MTE4NzU1NTF9.5IKGrzlalcHiRi_yLYhTawGJ2mnPhojAsfpfEz0v5To",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://rahulshettyacademy.com/api/ecom/product/delete-product/6a1d91ac17ee3e78baaf93df",
+          "protocol": "https",
+          "host": [
+            "rahulshettyacademy",
+            "com"
+          ],
+          "path": [
+            "api",
+            "ecom",
+            "product",
+            "delete-product",
+            "6a1d91ac17ee3e78baaf93df"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "View Order Details",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
